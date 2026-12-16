@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-15T09:25:31Z",
+  "generatedAt": "2026-12-16T09:20:42Z",
   "windowDays": 30,
   "groups": [
+    {
+      "label": "sense-exporter",
+      "kind": "repo",
+      "private": false,
+      "url": "https://github.com/dnesting/sense-exporter",
+      "lastAt": "2026-12-15T17:39:22Z",
+      "counts": [
+        {
+          "kind": "commits",
+          "n": 1,
+          "url": null
+        }
+      ]
+    },
     {
       "label": "trunk'd",
       "kind": "repo",
