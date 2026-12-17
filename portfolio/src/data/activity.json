@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:20:42Z",
+  "generatedAt": "2026-12-17T09:20:16Z",
   "windowDays": 30,
   "groups": [
     {
@@ -25,7 +25,7 @@
       "counts": [
         {
           "kind": "commits",
-          "n": 14,
+          "n": 13,
           "url": null
         }
       ]
