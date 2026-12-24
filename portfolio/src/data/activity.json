@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-23T09:20:27Z",
+  "generatedAt": "2026-12-24T09:20:11Z",
   "windowDays": 30,
   "groups": [
+    {
+      "label": "paultyng",
+      "kind": "org",
+      "private": false,
+      "url": null,
+      "lastAt": "2026-12-24T00:05:13Z",
+      "counts": [
+        {
+          "kind": "commits",
+          "n": 1,
+          "url": null
+        }
+      ]
+    },
     {
       "label": "longhorn",
       "kind": "org",
@@ -12,7 +26,7 @@
         {
           "kind": "issues",
           "n": 1,
-          "url": "https://github.com/search?q=org%3Alonghorn%20author%3Adnesting%20is%3Aissue%20created%3A%3E%3D2026-11-23&type=issues&s=updated&o=desc"
+          "url": "https://github.com/search?q=org%3Alonghorn%20author%3Adnesting%20is%3Aissue%20created%3A%3E%3D2026-11-24&type=issues&s=updated&o=desc"
         }
       ]
     },
@@ -39,7 +53,7 @@
       "counts": [
         {
           "kind": "commits",
-          "n": 13,
+          "n": 6,
           "url": null
         }
       ]
