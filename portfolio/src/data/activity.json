@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:20:11Z",
+  "generatedAt": "2026-12-25T09:20:20Z",
   "windowDays": 30,
   "groups": [
     {
@@ -26,7 +26,7 @@
         {
           "kind": "issues",
           "n": 1,
-          "url": "https://github.com/search?q=org%3Alonghorn%20author%3Adnesting%20is%3Aissue%20created%3A%3E%3D2026-11-24&type=issues&s=updated&o=desc"
+          "url": "https://github.com/search?q=org%3Alonghorn%20author%3Adnesting%20is%3Aissue%20created%3A%3E%3D2026-11-25&type=issues&s=updated&o=desc"
         }
       ]
     },
