@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:19:27Z",
+  "generatedAt": "2026-12-28T09:23:35Z",
   "windowDays": 30,
   "groups": [
     {
@@ -26,7 +26,7 @@
         {
           "kind": "issues",
           "n": 1,
-          "url": "https://github.com/search?q=org%3Alonghorn%20author%3Adnesting%20is%3Aissue%20created%3A%3E%3D2026-11-27&type=issues&s=updated&o=desc"
+          "url": "https://github.com/search?q=org%3Alonghorn%20author%3Adnesting%20is%3Aissue%20created%3A%3E%3D2026-11-28&type=issues&s=updated&o=desc"
         }
       ]
     },
@@ -40,20 +40,6 @@
         {
           "kind": "commits",
           "n": 1,
-          "url": null
-        }
-      ]
-    },
-    {
-      "label": "trunk'd",
-      "kind": "repo",
-      "private": true,
-      "url": null,
-      "lastAt": "2026-11-27T22:12:55Z",
-      "counts": [
-        {
-          "kind": "commits",
-          "n": 3,
           "url": null
         }
       ]
